@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pulse — Pricing CRO · Ksenia Bobrov</title>
-  <meta name="description" content="How a hypothesis-driven pricing page redesign generated a 23% lift in trial-to-paid conversion and $180K in additional ARR." />
+  <title>PIA — Design System · Ksenia Bobrov</title>
+  <meta name="description" content="Built a shared design system for Private Internet Access — turning scattered patterns into a unified, scalable foundation across 3 products." />
   <link rel="stylesheet" href="styles/main.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,40 +46,40 @@
             All Work
           </a>
           <span class="cs-hero__sep" aria-hidden="true"></span>
-          <span class="cs-hero__tag">Analytics SaaS</span>
+          <span class="cs-hero__tag">VPN</span>
           <span class="cs-hero__sep" aria-hidden="true"></span>
-          <span class="cs-hero__tag">CRO · Pricing Design</span>
+          <span class="cs-hero__tag">Design System · Components</span>
         </div>
 
         <div class="cs-outcome hero-animate">
-          <span class="cs-outcome__number">+23%</span>
-          <span class="cs-outcome__label">trial-to-paid conversion</span>
+          <span class="cs-outcome__number">100+</span>
+          <span class="cs-outcome__label">components built</span>
         </div>
 
         <h1 class="cs-hero__title hero-animate">
-          Pulse — Turning Browsers into Buyers
+          PIA Design System
         </h1>
 
         <p class="cs-hero__subtitle hero-animate">
-          Pulse Analytics had 40,000 monthly visits to their pricing page — but only 6.4% of trial users were converting to paid. The page had high intent traffic and a conversion problem. I led a structured CRO programme that identified the friction points and redesigned the page to convert.
+          Design system for a global VPN platform
         </p>
 
         <div class="cs-hero__meta hero-animate">
           <div class="cs-meta-item">
             <div class="cs-meta-item__label">Role</div>
-            <div class="cs-meta-item__value">Senior UX Designer (CRO Lead)</div>
+            <div class="cs-meta-item__value">Product Designer</div>
           </div>
           <div class="cs-meta-item">
-            <div class="cs-meta-item__label">Timeline</div>
-            <div class="cs-meta-item__value">10 weeks</div>
+            <div class="cs-meta-item__label">Year</div>
+            <div class="cs-meta-item__value">2025</div>
           </div>
           <div class="cs-meta-item">
             <div class="cs-meta-item__label">Team</div>
-            <div class="cs-meta-item__value">Growth PM, 2 Engineers, Copywriter</div>
+            <div class="cs-meta-item__value">1 PM, 2 Designers, 1 Dev</div>
           </div>
           <div class="cs-meta-item">
             <div class="cs-meta-item__label">Tools</div>
-            <div class="cs-meta-item__value">Figma, Hotjar, Optimizely, Heap</div>
+            <div class="cs-meta-item__value">Figma</div>
           </div>
         </div>
 
@@ -91,282 +91,234 @@
     <div class="cs-layout" style="padding-top: var(--sp-8); padding-bottom: var(--sp-9);">
 
       <aside class="cs-sidenav" aria-label="Section navigation">
-        <a href="#overview"   class="cs-sidenav__link is-active">Overview</a>
-        <a href="#problem"    class="cs-sidenav__link">The Problem</a>
-        <a href="#research"   class="cs-sidenav__link">Research</a>
-        <a href="#strategy"   class="cs-sidenav__link">Strategy</a>
-        <a href="#system"     class="cs-sidenav__link">Design Decisions</a>
-        <a href="#solution"   class="cs-sidenav__link">Solution</a>
+        <a href="#role"       class="cs-sidenav__link is-active">My Role</a>
+        <a href="#context"    class="cs-sidenav__link">Context</a>
+        <a href="#problem"    class="cs-sidenav__link">Problem</a>
+        <a href="#goal"       class="cs-sidenav__link">Goal</a>
+        <a href="#approach"   class="cs-sidenav__link">Approach</a>
+        <a href="#challenges" class="cs-sidenav__link">Challenges</a>
+        <a href="#built"      class="cs-sidenav__link">What We Built</a>
+        <a href="#result"     class="cs-sidenav__link">Result</a>
         <a href="#impact"     class="cs-sidenav__link">Impact</a>
-        <a href="#reflection" class="cs-sidenav__link">Reflection</a>
       </aside>
 
       <article>
 
-        <!-- 1. Overview -->
-        <section class="cs-section" id="overview">
+        <!-- 1. My Role -->
+        <section class="cs-section" id="role">
           <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">01 — Overview</div>
-            <h2 class="cs-section__title">A page with high traffic and a conversion ceiling</h2>
+            <div class="cs-section__label">01 — My Role</div>
+            <h2 class="cs-section__title">Building the system as a team</h2>
           </div>
           <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            Pulse is a product analytics platform for SaaS companies. Their growth team had built a strong SEO and paid acquisition engine — 40,000 monthly visits to the pricing page, with high-intent traffic from comparison searches and review sites. Yet trial-to-paid conversion sat at 6.4%, well below the 10–12% benchmark for this category.
+            As part of a team of three designers, I helped build the Design System by turning existing patterns into a shared, practical system and working closely with developers to make it easy to use.
           </p>
-          <p class="cs-body" data-reveal="fade-up" data-delay="2">
-            The commercial stakes were direct: a 3% lift in conversion would represent approximately $780K in additional ARR at their current pricing and traffic levels. The pricing page was, by a wide margin, the highest-leverage UX problem in the business.
-          </p>
-
-          <div class="cs-image-block" data-reveal="scale" data-delay="1">
-            <div class="cs-image-block__visual" style="background: linear-gradient(150deg, #FAFFFE, #F0FDF4); padding: 40px; display: flex; align-items: center; justify-content: center;">
-              <!-- Conversion gap visual -->
-              <div style="display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 520px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div style="font-size: 12px; font-weight: 600; color: var(--secondary); font-family: var(--font-body); width: 140px; text-align: right; flex-shrink: 0;">Monthly visits</div>
-                  <div style="background: var(--green-mid); height: 32px; border-radius: 4px; flex: 1; display: flex; align-items: center; padding: 0 12px; font-size: 12px; font-weight: 700; color: #166534; font-family: var(--font-body);">40,000</div>
-                </div>
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div style="font-size: 12px; font-weight: 600; color: var(--secondary); font-family: var(--font-body); width: 140px; text-align: right; flex-shrink: 0;">Trials started</div>
-                  <div style="background: var(--green-soft); border: 1px solid var(--green-mid); height: 32px; border-radius: 4px; width: 22%; display: flex; align-items: center; padding: 0 12px; font-size: 12px; font-weight: 700; color: var(--green-strong); font-family: var(--font-body);">2,560</div>
-                </div>
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <div style="font-size: 12px; font-weight: 600; color: var(--secondary); font-family: var(--font-body); width: 140px; text-align: right; flex-shrink: 0;">Converted to paid</div>
-                  <div style="background: rgba(239,68,68,0.08); border: 1.5px dashed rgba(239,68,68,0.3); height: 32px; border-radius: 4px; width: 6.4%; min-width: 80px; display: flex; align-items: center; padding: 0 12px; font-size: 12px; font-weight: 700; color: #DC2626; font-family: var(--font-body);">163</div>
-                </div>
-                <div style="margin-top: 4px; padding: 12px 16px; background: rgba(239,68,68,0.06); border-radius: 8px; border: 1px solid rgba(239,68,68,0.1);">
-                  <div style="font-size: 12px; color: #DC2626; font-weight: 600; font-family: var(--font-body);">6.4% trial-to-paid conversion — 4pts below category benchmark</div>
-                </div>
-              </div>
-            </div>
-            <div class="cs-image-block__caption">The conversion gap — strong traffic, a healthy trial rate, but significant drop-off at the payment decision</div>
-          </div>
         </section>
 
 
-        <!-- 2. Problem -->
+        <!-- 2. Context -->
+        <section class="cs-section" id="context">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">02 — Context</div>
+            <h2 class="cs-section__title">A growing product without a shared foundation</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            Private Internet Access (PIA) is a global VPN product with high traffic and ongoing experiments.
+          </p>
+          <p class="cs-body" data-reveal="fade-up" data-delay="2">
+            As the site grew, teams made decisions independently, and similar patterns stopped looking and behaving the same. We built a Design System to create one shared foundation for how design decisions are made.
+          </p>
+        </section>
+
+
+        <!-- 3. The Problem -->
         <section class="cs-section" id="problem">
           <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">02 — The Problem</div>
-            <h2 class="cs-section__title">Friction at the moment of commitment</h2>
+            <div class="cs-section__label">03 — The Problem</div>
+            <h2 class="cs-section__title">No shared foundation for design decisions</h2>
           </div>
           <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            An initial heuristic review and heatmap analysis surfaced a cluster of compounding issues on the existing pricing page.
-          </p>
-
-          <div class="cs-list" data-reveal="fade-up" data-delay="2">
-            <div class="cs-list__item"><strong>Hierarchy confusion:</strong> The most popular plan (Growth) was not visually distinguished from the others. No plan was recommended. Users reported feeling "unsure which to pick" in session replay comments.</div>
-            <div class="cs-list__item"><strong>Feature table anxiety:</strong> A 28-row feature comparison table below the pricing cards introduced too much information at the decision moment, creating analysis paralysis rather than confidence.</div>
-            <div class="cs-list__item"><strong>No social proof at the CTA:</strong> The "Start Free Trial" buttons appeared with no supporting trust signals — no testimonials, no company logos, no review scores — in the most critical scroll zone.</div>
-            <div class="cs-list__item"><strong>Pricing opacity on annual plans:</strong> The monthly/annual toggle existed, but the annual savings were buried. 78% of users never toggled it, despite annual plans being 40% more profitable for the business.</div>
-            <div class="cs-list__item"><strong>Unclear free trial terms:</strong> "14-day free trial" appeared once, in small text. Exit survey data showed 31% of non-converters thought they'd be charged immediately.</div>
-          </div>
-
-          <div class="cs-insight" data-reveal="scale" data-delay="1">
-            <div class="cs-insight__quote">"I genuinely didn't know which plan I needed. I spent 15 minutes on the page and left to 'think about it.'"</div>
-            <div class="cs-insight__source">— Exit survey respondent (non-converter, SMB)</div>
-          </div>
-        </section>
-
-
-        <!-- 3. Research -->
-        <section class="cs-section" id="research">
-          <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">03 — Research &amp; Insights</div>
-            <h2 class="cs-section__title">Finding the real conversion killers</h2>
-          </div>
-          <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            Before running any experiments, I spent three weeks building a rigorous evidence base. CRO without research is just guessing with nicer tools.
-          </p>
-
-          <div class="cs-two-col" data-reveal="fade-up" data-delay="2">
-            <div class="cs-insight" style="margin: 0;">
-              <div style="font-size: var(--text-xs); font-weight: 600; letter-spacing: var(--ls-wider); text-transform: uppercase; color: var(--tertiary); margin-bottom: var(--sp-3);">Behavioural Data</div>
-              <div class="cs-list">
-                <div class="cs-list__item">Hotjar heatmaps + scroll maps on 10,000 sessions</div>
-                <div class="cs-list__item">Session recordings: 80 non-converters, 40 converters</div>
-                <div class="cs-list__item">Heap funnel: pricing page → trial start → upgrade</div>
-                <div class="cs-list__item">Exit survey: 200 responses from non-converters</div>
-              </div>
-            </div>
-            <div class="cs-insight" style="margin: 0;">
-              <div style="font-size: var(--text-xs); font-weight: 600; letter-spacing: var(--ls-wider); text-transform: uppercase; color: var(--tertiary); margin-bottom: var(--sp-3);">Qualitative</div>
-              <div class="cs-list">
-                <div class="cs-list__item">8 user interviews (4 converters, 4 non-converters)</div>
-                <div class="cs-list__item">Competitive teardown: 14 SaaS pricing pages</div>
-                <div class="cs-list__item">Sales team interviews on common objections</div>
-              </div>
-            </div>
-          </div>
-
-          <p class="cs-body" data-reveal="fade-up" data-delay="1" style="margin-top: var(--sp-5);">
-            The most telling data point: session replays showed converters spent an average of 2.1 minutes on the page before clicking "Start Trial." Non-converters spent 4.8 minutes — more time, more confusion, no conversion. More information was working against us.
-          </p>
-        </section>
-
-
-        <!-- 4. Strategy -->
-        <section class="cs-section" id="strategy">
-          <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">04 — Strategic Decisions</div>
-            <h2 class="cs-section__title">A hypothesis-led approach</h2>
-          </div>
-          <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            I structured the work as a prioritised hypothesis backlog — ranking each change by confidence (evidence strength), impact (conversion potential), and ease (implementation cost). This prevented us from running nine simultaneous changes and not knowing which one worked.
-          </p>
-
-          <div class="philosophy-grid" data-reveal="fade-up" data-delay="1">
-            <div class="philosophy-card">
-              <div class="philosophy-card__icon" style="font-size: 12px; font-weight: 700; font-family: var(--font-body);">H1</div>
-              <div class="philosophy-card__title">Recommended plan treatment</div>
-              <div class="philosophy-card__desc">Adding a "Most Popular" badge and visual elevation to the Growth plan will reduce decision paralysis and increase Growth plan selection.</div>
-            </div>
-            <div class="philosophy-card">
-              <div class="philosophy-card__icon" style="font-size: 12px; font-weight: 700; font-family: var(--font-body);">H2</div>
-              <div class="philosophy-card__title">Trust signals at CTA</div>
-              <div class="philosophy-card__desc">Adding social proof (logos, review score, quote) adjacent to the primary CTA will increase trial start rate by reducing perceived risk.</div>
-            </div>
-            <div class="philosophy-card">
-              <div class="philosophy-card__icon" style="font-size: 12px; font-weight: 700; font-family: var(--font-body);">H3</div>
-              <div class="philosophy-card__title">Annual savings surfacing</div>
-              <div class="philosophy-card__desc">Showing the annual savings prominently (not behind a toggle) will increase annual plan selection and improve LTV from first conversion.</div>
-            </div>
-            <div class="philosophy-card">
-              <div class="philosophy-card__icon" style="font-size: 12px; font-weight: 700; font-family: var(--font-body);">H4</div>
-              <div class="philosophy-card__title">Trial terms prominence</div>
-              <div class="philosophy-card__desc">Making "No credit card required. Cancel anytime." a first-class UI element (not fine print) will reduce abandonment driven by commitment anxiety.</div>
-            </div>
-          </div>
-        </section>
-
-
-        <!-- 5. Design Decisions -->
-        <section class="cs-section" id="system">
-          <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">05 — Design Decisions</div>
-            <h2 class="cs-section__title">What changed and why</h2>
-          </div>
-
-          <div class="cs-image-block" data-reveal="scale" data-delay="1">
-            <div class="cs-image-block__visual" style="background: linear-gradient(160deg, #FAFFFE 0%, #F0FDF4 100%); padding: 40px; display: flex; align-items: flex-start; justify-content: center; gap: 20px; flex-wrap: wrap;">
-              <!-- Redesigned pricing cards (CSS only) -->
-              <div style="display: flex; gap: 16px; align-items: flex-start;">
-                <!-- Starter -->
-                <div style="background: white; border: 1px solid var(--border); border-radius: 14px; padding: 24px; width: 160px;">
-                  <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--tertiary); margin-bottom: 10px; font-family: var(--font-body);">Starter</div>
-                  <div style="font-size: 28px; font-weight: 800; font-family: var(--font-display); color: var(--primary); line-height: 1; margin-bottom: 4px;">$29</div>
-                  <div style="font-size: 11px; color: var(--tertiary); font-family: var(--font-body); margin-bottom: 16px;">per month</div>
-                  <div style="height: 4px; background: var(--surface-muted); border-radius: 2px; margin-bottom: 6px;"></div>
-                  <div style="height: 4px; background: var(--surface-muted); border-radius: 2px; margin-bottom: 6px; width: 75%;"></div>
-                  <div style="height: 4px; background: var(--surface-muted); border-radius: 2px; margin-bottom: 16px; width: 60%;"></div>
-                  <div style="height: 30px; border-radius: 6px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: var(--secondary); font-family: var(--font-body);">Get started</div>
-                </div>
-                <!-- Growth — featured -->
-                <div style="background: var(--primary); border-radius: 14px; padding: 24px; width: 160px; position: relative; margin-top: -8px; box-shadow: 0 20px 60px rgba(10,10,10,0.2);">
-                  <div style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--green-strong); color: white; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 100px; white-space: nowrap; font-family: var(--font-body);">Most Popular</div>
-                  <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.5); margin-bottom: 10px; font-family: var(--font-body);">Growth</div>
-                  <div style="font-size: 28px; font-weight: 800; font-family: var(--font-display); color: white; line-height: 1; margin-bottom: 4px;">$79</div>
-                  <div style="font-size: 11px; color: rgba(255,255,255,0.5); font-family: var(--font-body); margin-bottom: 16px;">per month</div>
-                  <div style="height: 4px; background: rgba(255,255,255,0.12); border-radius: 2px; margin-bottom: 6px;"></div>
-                  <div style="height: 4px; background: rgba(255,255,255,0.12); border-radius: 2px; margin-bottom: 6px; width: 75%;"></div>
-                  <div style="height: 4px; background: rgba(255,255,255,0.12); border-radius: 2px; margin-bottom: 16px; width: 60%;"></div>
-                  <div style="height: 30px; border-radius: 6px; background: white; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--primary); font-family: var(--font-body);">Start free trial</div>
-                </div>
-                <!-- Scale -->
-                <div style="background: white; border: 1px solid var(--border); border-radius: 14px; padding: 24px; width: 160px;">
-                  <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--tertiary); margin-bottom: 10px; font-family: var(--font-body);">Scale</div>
-                  <div style="font-size: 28px; font-weight: 800; font-family: var(--font-display); color: var(--primary); line-height: 1; margin-bottom: 4px;">$149</div>
-                  <div style="font-size: 11px; color: var(--tertiary); font-family: var(--font-body); margin-bottom: 16px;">per month</div>
-                  <div style="height: 4px; background: var(--surface-muted); border-radius: 2px; margin-bottom: 6px;"></div>
-                  <div style="height: 4px; background: var(--surface-muted); border-radius: 2px; margin-bottom: 6px; width: 75%;"></div>
-                  <div style="height: 4px; background: var(--surface-muted); border-radius: 2px; margin-bottom: 16px; width: 60%;"></div>
-                  <div style="height: 30px; border-radius: 6px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: var(--secondary); font-family: var(--font-body);">Get started</div>
-                </div>
-              </div>
-            </div>
-            <div class="cs-image-block__caption">Redesigned pricing cards — recommended plan treatment with clear visual hierarchy and CTA prominence</div>
-          </div>
-
-          <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            The feature comparison table was replaced with a three-column "feature summary" format — the 8 most-cited decision factors from user research, displayed as simple checkmarks. Users who wanted the full comparison could expand it.
+            As the product grew, teams made decisions on their own. Similar elements began to look different from page to page. There was no shared structure to guide decisions, and the product stopped feeling consistent.
           </p>
           <p class="cs-body" data-reveal="fade-up" data-delay="2">
-            Trust signals were redesigned as a horizontal band immediately below the pricing cards: five company logos, a G2 review score (4.8/5 with 340 reviews), and a single customer quote. These moved from the page footer to the decision zone.
+            Across the site, this showed up as:
           </p>
+          <div class="cs-list" data-reveal="fade-up" data-delay="3">
+            <div class="cs-list__item">Inconsistent button hierarchy</div>
+            <div class="cs-list__item">Multiple versions of comparison tables</div>
+            <div class="cs-list__item">Different feature layouts solving the same need</div>
+            <div class="cs-list__item">Mixed icon styles</div>
+            <div class="cs-list__item">Low component reusability</div>
+          </div>
         </section>
 
 
-        <!-- 6. Solution -->
-        <section class="cs-section" id="solution">
+        <!-- 4. The Goal -->
+        <section class="cs-section" id="goal">
           <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">06 — Solution</div>
-            <h2 class="cs-section__title">A staged test-and-ship process</h2>
+            <div class="cs-section__label">04 — The Goal</div>
+            <h2 class="cs-section__title">One structure to guide design decisions</h2>
           </div>
           <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            Rather than redesigning the whole page and shipping it all at once, I advocated for a sequenced A/B testing programme — running one hypothesis at a time so we could attribute impact clearly.
+            Create a shared structure that guides design decisions, defines clear patterns across the site, and turns repeated solutions into reusable building blocks.
+          </p>
+        </section>
+
+
+        <!-- 5. Design Approach -->
+        <section class="cs-section" id="approach">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">05 — Design Approach</div>
+            <h2 class="cs-section__title">Align the product, not redesign it</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            We approached the Design System as a way to align the product, not to redesign it. 3 simple ideas guided our decisions:
+          </p>
+          <div class="cs-list" data-reveal="fade-up" data-delay="2">
+            <div class="cs-list__item">Prioritize stability over visual perfection</div>
+            <div class="cs-list__item">Formalize only what proves scalable</div>
+            <div class="cs-list__item">Build on what already works</div>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="3">
+            This mindset guided how we handled tokens, components, and content blocks.
+          </p>
+        </section>
+
+
+        <!-- 6. Key Challenges -->
+        <section class="cs-section" id="challenges">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">06 — Key Challenges</div>
+            <h2 class="cs-section__title">Building a system inside a live product</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            The Design System was built inside a live product, with constant experiments and multiple teams moving in parallel. This created four core challenges that shaped every decision we made:
           </p>
 
-          <div class="cs-list" data-reveal="fade-up" data-delay="2">
-            <div class="cs-list__item"><strong>Test 1 (weeks 3–5):</strong> Recommended plan treatment (H1). 2-week runtime, 50/50 split. Result: +11% increase in Growth plan selection, +7% overall trial start rate.</div>
-            <div class="cs-list__item"><strong>Test 2 (weeks 5–7):</strong> Trust signals at CTA (H2). 2-week runtime. Result: +9% trial start rate improvement. Statistically significant at 95% confidence.</div>
-            <div class="cs-list__item"><strong>Test 3 (weeks 7–9):</strong> Annual savings surfacing + trial terms (H3 + H4 combined). Result: 38% increase in annual plan selection, +6% on overall conversion.</div>
-            <div class="cs-list__item"><strong>Week 10:</strong> All winning variants rolled out as the permanent page. Full redesign of feature comparison section shipped as a follow-on in week 12.</div>
+          <div class="philosophy-grid" data-reveal="fade-up" data-delay="2">
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">01</div>
+              <div class="philosophy-card__title">Consistency vs. Cost</div>
+              <div class="philosophy-card__desc">Not every imperfect component could be rebuilt. Every change required time, QA, and security review.</div>
+            </div>
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">02</div>
+              <div class="philosophy-card__title">Building Inside a Live Product</div>
+              <div class="philosophy-card__desc">The system was created while the site kept evolving. Old pages, partial systems, and new standards existed together.</div>
+            </div>
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">03</div>
+              <div class="philosophy-card__title">Aligning Existing Efforts</div>
+              <div class="philosophy-card__desc">Different teams had already built system parts. We had to align, refine, and deprecate without disruption.</div>
+            </div>
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">04</div>
+              <div class="philosophy-card__title">Flexibility in a CRO Environment</div>
+              <div class="philosophy-card__desc">Experiments never stopped. The system had to allow variation without breaking structure.</div>
+            </div>
           </div>
         </section>
 
 
-        <!-- 7. Impact -->
+        <!-- 7. What We Built -->
+        <section class="cs-section" id="built">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">07 — What We Built</div>
+            <h2 class="cs-section__title">Three layers of the system</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            The system was organized into three layers:
+          </p>
+
+          <!-- Web Tokens -->
+          <div style="margin-top: var(--sp-6);" data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">Web Tokens</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-3);">
+              The foundational layer of the system. Shared decisions that define how the product looks and behaves.
+            </p>
+            <div class="cs-list">
+              <div class="cs-list__item">Colors</div>
+              <div class="cs-list__item">Spatial system (spacing &amp; layout rules)</div>
+              <div class="cs-list__item">Typography</div>
+              <div class="cs-list__item">Motion &amp; transitions</div>
+            </div>
+            <p class="cs-body" style="margin-top:var(--sp-3);">
+              These tokens ensured that every page started from the same visual language before components were even involved.
+            </p>
+          </div>
+
+          <!-- Core Components -->
+          <div style="margin-top: var(--sp-6);" data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">Core Components</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-3);">
+              These are the fundamental UI building blocks of the system. Buttons, inputs, navigation, cards, modals, layout elements, and structural components like grid and typography.
+            </p>
+            <p class="cs-body">
+              Here, we focused on organizing what already existed — clarifying hierarchy, reducing unnecessary variants, and defining clear usage rules.
+            </p>
+          </div>
+
+          <!-- Web Content Blocks -->
+          <div style="margin-top: var(--sp-6);" data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">Web Content Blocks</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-3);">
+              These are the main sections users interact with on the page. Here, we reduced duplication and defined clear layout types. Instead of many variations, we created a small set of repeatable structures:
+            </p>
+            <div class="cs-list">
+              <div class="cs-list__item"><strong>Feature blocks</strong> — 3 or 4 columns explaining capabilities</div>
+              <div class="cs-list__item"><strong>Social proof blocks</strong> — testimonials and reviews</div>
+              <div class="cs-list__item"><strong>Conversion blocks</strong> — pricing, sticky CTA, payment sections</div>
+              <div class="cs-list__item"><strong>Utility blocks</strong> — steps, widgets, downloads</div>
+              <div class="cs-list__item"><strong>Hero section</strong> — the primary top section</div>
+            </div>
+            <p class="cs-body" style="margin-top:var(--sp-3);">
+              From scattered variations to a predictable, reusable system.
+            </p>
+          </div>
+        </section>
+
+
+        <!-- 8. The Result -->
+        <section class="cs-section" id="result">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">08 — The Result</div>
+            <h2 class="cs-section__title">From scattered patterns to one clear structure</h2>
+          </div>
+
+          <!-- What Changed -->
+          <div style="margin-bottom: var(--sp-6);" data-reveal="fade-up" data-delay="1">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">What Changed</div>
+            <p class="cs-body">
+              Before — multiple interpretations of the same patterns.
+            </p>
+            <p class="cs-body">
+              After — one clear structure across pages.
+            </p>
+          </div>
+
+          <!-- How It Works Today -->
+          <div data-reveal="fade-up" data-delay="2">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">How It Works Today</div>
+            <div class="cs-list">
+              <div class="cs-list__item">Designers start from predefined tokens and blocks.</div>
+              <div class="cs-list__item">Developers reuse standardized components.</div>
+              <div class="cs-list__item">Experiments plug into an existing structure.</div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- 9. The Impact -->
         <section class="cs-section" id="impact">
           <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">07 — Impact</div>
-            <h2 class="cs-section__title">Conversion gains that compounded</h2>
+            <div class="cs-section__label">09 — The Impact</div>
+            <h2 class="cs-section__title">A foundation that scales</h2>
           </div>
-
-          <div class="impact-grid" data-stagger>
-            <div class="impact-card" data-stagger-item data-reveal="fade-up">
-              <div class="impact-card__number" data-count="23" data-suffix="%">23%</div>
-              <div class="impact-card__label">Lift in trial-to-paid<br>conversion (6.4% → 7.9%)</div>
-            </div>
-            <div class="impact-card" data-stagger-item data-reveal="fade-up" data-delay="1">
-              <div class="impact-card__number">$180K</div>
-              <div class="impact-card__label">Additional ARR<br>(annualised projection)</div>
-            </div>
-            <div class="impact-card" data-stagger-item data-reveal="fade-up" data-delay="2">
-              <div class="impact-card__number" data-count="38" data-suffix="%">38%</div>
-              <div class="impact-card__label">Increase in annual<br>plan selection</div>
-            </div>
+          <div class="cs-list" data-reveal="fade-up" data-delay="1">
+            <div class="cs-list__item">Fewer duplicates.</div>
+            <div class="cs-list__item">Clear hierarchy across pages.</div>
+            <div class="cs-list__item">Faster iteration without breaking consistency.</div>
           </div>
-
-          <div class="impact-grid" data-stagger style="margin-top: var(--sp-3);">
-            <div class="impact-card" data-stagger-item data-reveal="fade-up">
-              <div class="impact-card__number">2.1<span style="font-size: 0.5em; font-weight: 600;">min</span></div>
-              <div class="impact-card__label">Average time on page<br>(from 4.8min for non-converts)</div>
-            </div>
-            <div class="impact-card" data-stagger-item data-reveal="fade-up" data-delay="1">
-              <div class="impact-card__number" data-count="31" data-suffix="%">31%</div>
-              <div class="impact-card__label">Reduction in exit rate<br>from pricing page</div>
-            </div>
-            <div class="impact-card" data-stagger-item data-reveal="fade-up" data-delay="2">
-              <div class="impact-card__number" data-count="19" data-suffix="%">19%</div>
-              <div class="impact-card__label">Uplift in LTV for<br>first-month cohort</div>
-            </div>
-          </div>
-        </section>
-
-
-        <!-- 8. Reflection -->
-        <section class="cs-section" id="reflection">
-          <div class="cs-section__header" data-reveal="fade-up">
-            <div class="cs-section__label">08 — Reflection</div>
-            <h2 class="cs-section__title">What I learned about CRO</h2>
-          </div>
-          <p class="cs-body" data-reveal="fade-up" data-delay="1">
-            The most important lesson from this project: the highest-impact changes were the simplest ones. The recommended plan badge and trust signal placement — both changes that took under 2 hours to design and 4 hours to build — drove roughly 70% of the total conversion lift.
-          </p>
-          <p class="cs-body" data-reveal="fade-up" data-delay="2">
-            CRO isn't about clever design. It's about removing doubt at the moment of decision. The feature comparison table wasn't the problem — anxiety about commitment was. Every change that addressed the "is this safe?" feeling outperformed every change that addressed "does this look better?"
-          </p>
-          <p class="cs-body" data-reveal="fade-up" data-delay="3">
-            The annual plan toggle finding was unexpected: users didn't toggle it because they didn't know they wanted annual until we made it feel like the obvious choice. Framing and defaults matter more than offering choice. We could have run the whole programme as a single big-bang redesign, but the staged approach gave us something more valuable than a converted page — a repeatable methodology.
-          </p>
         </section>
 
       </article>
@@ -376,14 +328,15 @@
   </main>
 
 
+  <!-- ========== NEXT PROJECT ========== -->
   <section class="cs-next" aria-label="Next project">
     <div class="container" style="text-align: center;">
-      <div class="cs-next__label" data-reveal="fade-up">Back to Home</div>
+      <div class="cs-next__label" data-reveal="fade-up">Next Case Study</div>
       <h2 class="cs-next__title" data-reveal="fade-up" data-delay="1">
-        View All Projects
+        CyberGhost — CRO Experiments
       </h2>
-      <a href="index.html#work" class="btn btn--outline-light btn--lg" data-reveal="fade-up" data-delay="2">
-        See All Work
+      <a href="case-study-orbit.html" class="btn btn--outline-light btn--lg" data-reveal="fade-up" data-delay="2">
+        View Case Study
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -391,12 +344,14 @@
     </div>
   </section>
 
+
+  <!-- ========== FOOTER ========== -->
   <footer class="footer" aria-label="Site footer">
     <div class="container">
       <div class="footer__inner">
         <a href="index.html" class="footer__brand">KB.</a>
         <div class="footer__links">
-          <a href="mailto:hello@kseniabobrov.com" class="footer__link">hello@kseniabobrov.com</a>
+          <a href="mailto:kcbobrov@gmail.com" class="footer__link">kcbobrov@gmail.com</a>
           <a href="https://linkedin.com/in/kseniabobrov" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
         </div>
         <span class="footer__copy">&copy; 2025 Ksenia Bobrov</span>
