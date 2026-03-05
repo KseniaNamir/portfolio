@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ksenia Bobrov — Product & UX Designer</title>
+  <meta name="description" content="Strategic Product & UX Designer specialising in CRO, SaaS products, and scalable design systems." />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">KB.</a>
+      <div class="nav__links" role="list">
+        <a href="index.html#work" class="nav__link" role="listitem">Work</a>
+        <a href="about.html"      class="nav__link" role="listitem">About</a>
+        <a href="contact.html"    class="nav__link" role="listitem">Contact</a>
+      </div>
+      <a href="contact.html" class="nav__cta">
+        Let's talk
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <button class="nav__menu-btn" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="hero__content">
+
+        <h1 class="hero__headline hero-animate">
+          Half researcher, half designer.<br>
+          <em>Obsessed</em> with why people click.
+        </h1>
+
+        <p class="hero__sub hero-animate">
+          UX/UI Designer with a behavioral sciences background.<br>
+          I design things that feel obvious to use.
+        </p>
+
+        <div class="hero__ctas hero-animate">
+          <a href="#work" class="btn btn--primary btn--lg">
+            View Selected Work
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="about.html" class="btn btn--secondary btn--lg">About me</a>
+        </div>
+
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+
+    <!-- ========== SELECTED WORK ========== -->
+    <section class="work section" id="work" aria-label="Selected work">
+      <div class="container">
+
+        <div class="work__header">
+          <div>
+            <span class="eyebrow" data-reveal="fade-up">Selected Work</span>
+            <h2 class="headline-h2" style="margin-top: 16px;" data-reveal="fade-up" data-delay="1">
+              Projects that moved<br>the needle.
+            </h2>
+          </div>
+          <a href="about.html" class="arrow-link" data-reveal="fade-up" data-delay="2">
+            View full story
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="work__grid" data-stagger>
+
+          <!-- Card 1 — CyberGhost CRO -->
+          <div class="work__grid-item" data-stagger-item data-reveal="fade-up" data-delay="1">
+            <a href="case-study-orbit.html" class="project-card" aria-label="View CyberGhost CRO case study">
+
+              <div class="project-card__visual">
+                <!-- CSS Mockup: CyberGhost CRO Dashboard -->
+                <div class="mockup-cg project-card__img">
+                  <div class="mockup-cg__dots"></div>
+
+                  <div class="mockup-cg__layout">
+                    <!-- Left: Metrics -->
+                    <div class="mockup-cg__metrics">
+                      <div class="mockup-cg__metric-card">
+                        <div class="mockup-cg__metric-label">Add-on Conversion</div>
+                        <div class="mockup-cg__metric-value mockup-cg__metric-value--gold">+19.6%</div>
+                        <div class="mockup-cg__metric-sub">Primary outcome</div>
+                      </div>
+                      <div class="mockup-cg__metric-card">
+                        <div class="mockup-cg__metric-label">Sticky CTA Uplift</div>
+                        <div class="mockup-cg__metric-value mockup-cg__metric-value--green">+35%</div>
+                      </div>
+                      <div class="mockup-cg__metric-card">
+                        <div class="mockup-cg__metric-label">Pricing Reorder</div>
+                        <div class="mockup-cg__metric-value mockup-cg__metric-value--purple">+17%</div>
+                      </div>
+                    </div>
+
+                    <!-- Right: Chart + AB -->
+                    <div class="mockup-cg__right">
+                      <div class="mockup-cg__chart-wrap">
+                        <div class="mockup-cg__chart-title">Conversion trend</div>
+                        <svg class="mockup-cg__chart-svg" viewBox="0 0 140 60" fill="none">
+                          <!-- Grid lines -->
+                          <line x1="0" y1="15" x2="140" y2="15" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+                          <line x1="0" y1="30" x2="140" y2="30" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+                          <line x1="0" y1="45" x2="140" y2="45" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+                          <!-- Area fill -->
+                          <path d="M0 55 L10 48 L25 50 L40 42 L55 38 L70 30 L85 25 L100 18 L115 15 L130 10 L140 8 L140 60 L0 60Z"
+                                fill="url(#chartGrad)" opacity="0.4"/>
+                          <!-- Line -->
+                          <path d="M0 55 L10 48 L25 50 L40 42 L55 38 L70 30 L85 25 L100 18 L115 15 L130 10 L140 8"
+                                stroke="#FFD600" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                          <!-- Dot at end -->
+                          <circle cx="140" cy="8" r="3" fill="#FFD600"/>
+                          <circle cx="140" cy="8" r="5" fill="#FFD600" opacity="0.2"/>
+                          <defs>
+                            <linearGradient id="chartGrad" x1="70" y1="0" x2="70" y2="60" gradientUnits="userSpaceOnUse">
+                              <stop offset="0%" stop-color="#FFD600" stop-opacity="0.5"/>
+                              <stop offset="100%" stop-color="#FFD600" stop-opacity="0"/>
+                            </linearGradient>
+                          </defs>
+                        </svg>
+                      </div>
+
+                      <div class="mockup-cg__ab-row">
+                        <div class="mockup-cg__ab-card mockup-cg__ab-card--control">
+                          <div class="mockup-cg__ab-tag">Control</div>
+                          <div class="mockup-cg__ab-bar"></div>
+                          <div class="mockup-cg__ab-bar mockup-cg__ab-bar--short"></div>
+                          <div class="mockup-cg__ab-result">—</div>
+                        </div>
+                        <div class="mockup-cg__ab-card mockup-cg__ab-card--winner">
+                          <div class="mockup-cg__ab-tag">Winner &#9650;</div>
+                          <div class="mockup-cg__ab-bar mockup-cg__ab-bar--win"></div>
+                          <div class="mockup-cg__ab-bar mockup-cg__ab-bar--win mockup-cg__ab-bar--short"></div>
+                          <div class="mockup-cg__ab-result">+35%</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mockup-cg__badge">3 experiments shipped</div>
+                </div>
+                <div class="project-card__arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="project-card__meta">
+                <span class="project-card__tag">VPN SaaS · CRO · A/B Testing</span>
+                <h3 class="project-card__title">CyberGhost — CRO Experiments</h3>
+                <p class="project-card__desc">
+                  Designed and ran hypothesis-driven A/B experiments for a global VPN product — testing sticky CTAs, pricing layouts, and add-on pages to lift conversion without hurting trust.
+                </p>
+                <span class="project-card__metric">
+                  <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                    <path d="M2 8L8 2M8 2H4M8 2V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                  3 shipped experiments · Conversion uplift
+                </span>
+              </div>
+
+            </a>
+          </div>
+
+          <!-- Card 2 — Intego Account Redesign -->
+          <div class="work__grid-item" data-stagger-item data-reveal="fade-up" data-delay="2">
+            <a href="case-study-meridian.html" class="project-card" aria-label="View Intego Account Redesign case study">
+
+              <div class="project-card__visual">
+                <!-- CSS Mockup: Account dashboard UI -->
+                <div class="mockup-intego project-card__img">
+                  <div class="mockup-intego__sidebar">
+                    <div class="mockup-intego__avatar"></div>
+                    <div class="mockup-intego__nav-item active"></div>
+                    <div class="mockup-intego__nav-item"></div>
+                    <div class="mockup-intego__nav-item"></div>
+                    <div class="mockup-intego__nav-item"></div>
+                  </div>
+                  <div class="mockup-intego__main">
+                    <div class="mockup-intego__header"></div>
+                    <div class="mockup-intego__card">
+                      <div class="mockup-intego__card-title"></div>
+                      <div class="mockup-intego__card-row"></div>
+                      <div class="mockup-intego__card-row short"></div>
+                      <div class="mockup-intego__badge"></div>
+                    </div>
+                    <div class="mockup-intego__card mockup-intego__card--sm">
+                      <div class="mockup-intego__card-row"></div>
+                      <div class="mockup-intego__card-row short"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-card__arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="project-card__meta">
+                <span class="project-card__tag">Mac Security · UX Redesign · Account</span>
+                <h3 class="project-card__title">Intego — Account Redesign</h3>
+                <p class="project-card__desc">
+                  Redesigned the account management experience for a leading Mac security platform — simplifying license flows, rethinking navigation, and reducing support friction.
+                </p>
+                <span class="project-card__metric">
+                  <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                    <path d="M2 8L8 2M8 2H4M8 2V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                  Full platform redesign · iOS + Web
+                </span>
+              </div>
+
+            </a>
+          </div>
+
+          <!-- Card 3 — PIA Design System -->
+          <div class="work__grid-item" data-stagger-item data-reveal="fade-up" data-delay="3">
+            <a href="case-study-pulse.html" class="project-card" aria-label="View PIA Design System case study">
+
+              <div class="project-card__visual">
+                <!-- CSS Mockup: Design system tokens grid -->
+                <div class="mockup-pia project-card__img">
+                  <div class="mockup-pia__chip mockup-pia__chip--teal">Button</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--dark">Input</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--teal">Toggle</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--gray">Modal</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--dark">Badge</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--teal">Alert</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--gray">Card</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--dark">Nav</div>
+                  <div class="mockup-pia__block mockup-pia__block--token"></div>
+                  <div class="mockup-pia__block mockup-pia__block--cta"></div>
+                  <div class="mockup-pia__chip mockup-pia__chip--teal">Icon</div>
+                  <div class="mockup-pia__chip mockup-pia__chip--gray">Table</div>
+                </div>
+                <div class="project-card__arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="project-card__meta">
+                <span class="project-card__tag">VPN · Design System · Components</span>
+                <h3 class="project-card__title">PIA — Design System</h3>
+                <p class="project-card__desc">
+                  Built a shared design system for Private Internet Access — a global VPN platform. Translated existing patterns into scalable foundations, working closely with developers to make it easy to adopt.
+                </p>
+                <span class="project-card__metric">
+                  <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                    <path d="M2 8L8 2M8 2H4M8 2V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                  100+ components · 3 products unified
+                </span>
+              </div>
+
+            </a>
+          </div>
+
+        </div><!-- /work__grid -->
+      </div>
+    </section>
+
+
+    <!-- ========== ABOUT PREVIEW ========== -->
+    <section class="about-preview section" id="about-preview" aria-label="About preview">
+      <div class="container">
+        <div class="about-preview__inner">
+
+          <div>
+            <span class="about-preview__label" data-reveal="fade-up">About me</span>
+            <p class="about-preview__text" data-reveal="fade-up" data-delay="1">
+              I design with both precision and purpose — shipping UX that earns trust, reduces friction, and drives measurable growth.
+            </p>
+            <p class="about-preview__body" data-reveal="fade-up" data-delay="2">
+              My work lives at the intersection of strategy, systems thinking, and user empathy. I don't just make things look good — I make them work harder for the businesses and people who use them.
+            </p>
+            <a href="about.html" class="arrow-link" data-reveal="fade-up" data-delay="3">
+              Read full story
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div data-reveal="fade-left">
+            <div class="skills-grid">
+              <span class="skill-tag">CRO Strategy</span>
+              <span class="skill-tag">A/B Testing</span>
+              <span class="skill-tag">Design Systems</span>
+              <span class="skill-tag">User Research</span>
+              <span class="skill-tag">SaaS Onboarding</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Pricing Design</span>
+              <span class="skill-tag">Information Architecture</span>
+              <span class="skill-tag">Motion Design</span>
+              <span class="skill-tag">Accessibility</span>
+              <span class="skill-tag">Framer</span>
+              <span class="skill-tag">Analytics &amp; Funnels</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="index.html" class="footer__brand">KB.</a>
+        <div class="footer__links">
+          <a href="mailto:hello@kseniabobrov.com" class="footer__link">hello@kseniabobrov.com</a>
+          <a href="https://linkedin.com/in/kseniabobrov" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <span class="footer__copy">&copy; 2025 Ksenia Bobrov</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

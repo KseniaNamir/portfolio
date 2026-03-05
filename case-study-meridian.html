@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intego — Account Redesign · Ksenia Bobrov</title>
+  <meta name="description" content="Redesigning the Intego account experience — clearer hierarchy, better status visibility, and more confident users across dashboard, devices, and billing." />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">KB.</a>
+      <div class="nav__links">
+        <a href="index.html#work" class="nav__link">Work</a>
+        <a href="about.html"      class="nav__link">About</a>
+        <a href="contact.html"    class="nav__link">Contact</a>
+      </div>
+      <a href="contact.html" class="nav__cta">
+        Let's talk
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ========== CS HERO ========== -->
+    <header class="cs-hero">
+      <div class="container">
+
+        <div class="cs-hero__eyebrow">
+          <a href="index.html#work" class="cs-hero__tag" style="display:flex;align-items:center;gap:6px;color:var(--tertiary);transition:color 150ms;">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M10 7H2M5 4L2 7l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            All Work
+          </a>
+          <span class="cs-hero__sep" aria-hidden="true"></span>
+          <span class="cs-hero__tag">Mac Security</span>
+          <span class="cs-hero__sep" aria-hidden="true"></span>
+          <span class="cs-hero__tag">UX Redesign · Account</span>
+        </div>
+
+        <div class="cs-outcome hero-animate">
+          <span class="cs-outcome__number">4</span>
+          <span class="cs-outcome__label">Core screens redesigned</span>
+        </div>
+
+        <h1 class="cs-hero__title hero-animate">
+          Intego — Account Redesign
+        </h1>
+
+        <p class="cs-hero__subtitle hero-animate">
+          Intego users rely on their account to feel safe and in control. This case study shows how clearer hierarchy and action visibility helped users quickly understand their status and what to do next — without searching or interpreting.
+        </p>
+
+        <div class="cs-hero__meta hero-animate">
+          <div class="cs-meta-item">
+            <div class="cs-meta-item__label">Role</div>
+            <div class="cs-meta-item__value">Product Designer</div>
+          </div>
+          <div class="cs-meta-item">
+            <div class="cs-meta-item__label">Year</div>
+            <div class="cs-meta-item__value">2025</div>
+          </div>
+          <div class="cs-meta-item">
+            <div class="cs-meta-item__label">Team</div>
+            <div class="cs-meta-item__value">1 PM, 2 Designers, 1 Dev</div>
+          </div>
+          <div class="cs-meta-item">
+            <div class="cs-meta-item__label">Tools</div>
+            <div class="cs-meta-item__value">Figma</div>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+
+    <!-- ========== CASE STUDY BODY ========== -->
+    <div class="cs-layout" style="padding-top: var(--sp-8); padding-bottom: var(--sp-9);">
+
+      <aside class="cs-sidenav" aria-label="Section navigation">
+        <a href="#overview"   class="cs-sidenav__link is-active">Overview</a>
+        <a href="#problem"    class="cs-sidenav__link">The Problem</a>
+        <a href="#research"   class="cs-sidenav__link">Research</a>
+        <a href="#insights"   class="cs-sidenav__link">Insights</a>
+        <a href="#solution"   class="cs-sidenav__link">Final Design</a>
+        <a href="#impact"     class="cs-sidenav__link">Impact</a>
+      </aside>
+
+      <article>
+
+        <!-- 1. Overview -->
+        <section class="cs-section" id="overview">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">01 — Overview</div>
+            <h2 class="cs-section__title">Helping users feel safe at a glance</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            Intego is a Mac security product. Users rely on their account to feel safe and in control — but the existing experience made it hard to understand what mattered most. Everything had similar visual weight, protection status wasn't clear, and key actions were easy to miss.
+          </p>
+          <p class="cs-body" data-reveal="fade-up" data-delay="2">
+            I led the redesign of the account experience across the dashboard, devices, and billing areas. My focus was on clarifying priorities, improving hierarchy, and making key actions easier to find.
+          </p>
+
+          <!-- Overview screens -->
+          <div class="cs-image-block" data-reveal="scale" data-delay="1">
+            <div class="cs-image-block__visual" style="padding: 0; background: var(--surface-muted);">
+              <img src="https://www.figma.com/api/mcp/asset/59eab41a-5415-4e1f-b24d-52f6e700fe6a"
+                   alt="Intego account redesign — overview of new screens"
+                   style="width:100%;height:auto;display:block;" />
+            </div>
+            <div class="cs-image-block__caption">Redesigned account experience — dashboard, devices, subscriptions, and my account</div>
+          </div>
+        </section>
+
+
+        <!-- 2. Problem -->
+        <section class="cs-section" id="problem">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">02 — The Problem</div>
+            <h2 class="cs-section__title">No clear hierarchy, no clear confidence</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            The account experience didn't help users understand what mattered most. Everything had similar visual weight, protection status wasn't clear, and key actions were easy to miss.
+          </p>
+
+          <div class="cs-list" data-reveal="fade-up" data-delay="2">
+            <div class="cs-list__item">All sections were presented with equal visual weight — making it hard to know where to start.</div>
+            <div class="cs-list__item">Important actions were embedded inside dense layouts and easy to miss while scanning.</div>
+            <div class="cs-list__item">Users had to search across sections to confirm whether they were protected.</div>
+          </div>
+
+          <div class="cs-insight" data-reveal="scale" data-delay="1">
+            <div class="cs-insight__quote">These issues pointed to hierarchy and scannability problems — not missing features.</div>
+          </div>
+        </section>
+
+
+        <!-- 3. Research -->
+        <section class="cs-section" id="research">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">03 — Research</div>
+            <h2 class="cs-section__title">Understanding users before redesigning their experience</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            Before redesigning the account experience, I focused on understanding three things: who the users are, what they expect from a security product, and where the current experience breaks down. I worked with two existing research sources and conducted a heuristic evaluation.
+          </p>
+
+          <!-- User Research -->
+          <div class="cs-section__header" style="margin-top: var(--sp-6);" data-reveal="fade-up">
+            <div class="cs-section__label">User Research &amp; Personas</div>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            Looking across the existing personas, a clear pattern stood out: users did not see themselves as security experts and expected the product to handle protection reliably in the background. They relied on automation and external signals to feel protected, rather than checking settings or understanding technical details.
+          </p>
+
+          <!-- Persona card -->
+          <div class="cs-insight" data-reveal="scale" data-delay="1" style="display:flex;gap:var(--sp-4);align-items:flex-start;">
+            <img src="https://www.figma.com/api/mcp/asset/7c1239a4-ab07-4d31-aeb7-eafc06f86e3e"
+                 alt="Cautious Retiree persona"
+                 style="width:64px;height:64px;border-radius:50%;object-fit:cover;flex-shrink:0;" />
+            <div>
+              <div style="font-size:var(--text-sm);font-weight:700;color:var(--primary);margin-bottom:var(--sp-1);">Cautious Retiree</div>
+              <div style="font-size:var(--text-sm);color:var(--secondary);margin-bottom:var(--sp-2);">Mac user who wants to feel protected without managing settings</div>
+              <div class="cs-list" style="margin:0;">
+                <div class="cs-list__item"><em>"I double up on security by using Avast &amp; Malwarebytes too."</em></div>
+                <div class="cs-list__item"><strong>Security mindset:</strong> "I trust real-time scanning to always run and protect me."</div>
+                <div class="cs-list__item"><strong>Status understanding:</strong> "I don't understand the red dot in the menu bar."</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="cs-body" data-reveal="fade-up" data-delay="1" style="margin-top:var(--sp-4);">
+            <strong>What this meant for the account experience:</strong>
+          </p>
+          <div class="cs-list" data-reveal="fade-up" data-delay="2">
+            <div class="cs-list__item">Users needed clear confirmation that protection is active.</div>
+            <div class="cs-list__item">Status had to be easy to understand at a glance.</div>
+            <div class="cs-list__item">The account should reduce interpretation, not add it.</div>
+          </div>
+
+          <!-- Competitor research -->
+          <div class="cs-section__header" style="margin-top: var(--sp-6);" data-reveal="fade-up">
+            <div class="cs-section__label">Competitor &amp; Market Research</div>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            I reviewed competitor web account dashboards to understand how protection status and next actions are handled in this category. In both Malwarebytes and Kaspersky, protection status is shown immediately on entry — users don't need to scan the page or interpret secondary indicators.
+          </p>
+
+          <div class="cs-two-col" data-reveal="fade-up" data-delay="2">
+            <div class="cs-image-block" style="margin:0;">
+              <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);">
+                <img src="https://www.figma.com/api/mcp/asset/f5ad951a-18f5-4e4a-b1b3-6a75093d8aee"
+                     alt="Malwarebytes account dashboard — protection status visible immediately"
+                     style="width:100%;height:100%;object-fit:cover;display:block;" />
+              </div>
+              <div class="cs-image-block__caption">Malwarebytes — status visible immediately on entry</div>
+            </div>
+            <div class="cs-image-block" style="margin:0;">
+              <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);">
+                <img src="https://www.figma.com/api/mcp/asset/ed1a5e8f-c66a-4ba1-8a39-f978a4fae40e"
+                     alt="Competitor account dashboard — protection status and primary actions"
+                     style="width:100%;height:100%;object-fit:cover;display:block;" />
+              </div>
+              <div class="cs-image-block__caption">Competitor — primary actions placed next to status</div>
+            </div>
+          </div>
+
+          <div class="cs-insight" data-reveal="scale" data-delay="1">
+            <div class="cs-insight__quote">In security products, clarity of status and priorities is a baseline expectation — not a design preference.</div>
+          </div>
+        </section>
+
+
+        <!-- 4. Insights -->
+        <section class="cs-section" id="insights">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">04 — Insights</div>
+            <h2 class="cs-section__title">From patterns to design decisions</h2>
+          </div>
+          <p class="cs-body" data-reveal="fade-up" data-delay="1">
+            While each screen revealed different usability issues, several patterns repeated across the experience. These patterns informed the insights and UI decisions below.
+          </p>
+
+          <div class="philosophy-grid" data-reveal="fade-up" data-delay="2">
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">01</div>
+              <div class="philosophy-card__title">First impression defines trust</div>
+              <div class="philosophy-card__desc">
+                <strong>Insight:</strong> Users judge security by what they see first.<br>
+                <strong>Design approach:</strong> Prioritise reassurance before features.<br>
+                <strong>UI decision:</strong> Protection status and plan summary are the first elements visible on entry.
+              </div>
+            </div>
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">02</div>
+              <div class="philosophy-card__title">Clear status builds confidence</div>
+              <div class="philosophy-card__desc">
+                <strong>Insight:</strong> When protection status isn't clear, trust drops — even if protection is active.<br>
+                <strong>Design approach:</strong> Remove any need for interpretation.<br>
+                <strong>UI decision:</strong> Use explicit status text ("Active") instead of relying on visual cues alone.
+              </div>
+            </div>
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">03</div>
+              <div class="philosophy-card__title">Less choice, less friction</div>
+              <div class="philosophy-card__desc">
+                <strong>Insight:</strong> Clear priorities reduce anxiety and decision effort.<br>
+                <strong>Design approach:</strong> Limit choices and guide action.<br>
+                <strong>UI decision:</strong> Each section highlights one primary action; secondary actions are visually de-emphasised.
+              </div>
+            </div>
+            <div class="philosophy-card">
+              <div class="philosophy-card__icon">04</div>
+              <div class="philosophy-card__title">Placement beats explanation</div>
+              <div class="philosophy-card__desc">
+                <strong>Insight:</strong> Users scan, not read — content placement is more powerful than copy volume.<br>
+                <strong>Design approach:</strong> Group related information spatially.<br>
+                <strong>UI decision:</strong> Key information is grouped in one place; coverage and plan status are immediately visible on each screen.
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- 5. Solution — Final Design -->
+        <section class="cs-section" id="solution">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">05 — Final Design</div>
+            <h2 class="cs-section__title">Account experience — screen by screen</h2>
+          </div>
+
+          <!-- Overview / Dashboard -->
+          <div style="margin-bottom: var(--sp-8);" data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">Overview / Dashboard</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              From the research, it was clear that users often open the account just to make sure everything is working. The goal of this screen was to answer that question immediately and reduce the need to search or interpret information.
+            </p>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              <strong>Before:</strong> the dashboard presented all sections with equal weight. Users had to scan the page to understand whether they were protected or what to do next.<br>
+              <strong>After:</strong> protection status and next actions are immediately visible.
+            </p>
+            <div class="cs-two-col" style="margin-top:var(--sp-4);">
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/b8033a7d-a6b8-4101-8d2f-12aca844ceeb"
+                       alt="Dashboard before redesign"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">Before — equal weight, no clear status</div>
+              </div>
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/c5bceefd-ddec-496f-a188-9bf94fe44738"
+                       alt="Dashboard after redesign — protection status visible immediately"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">After — protection status visible immediately, primary actions easy to spot</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Devices -->
+          <div style="margin-bottom: var(--sp-8);" data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">Devices</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              Users expect the account to clearly show what's protected and what still needs attention. The previous device list was hard to scan and focused on technical details instead of coverage clarity.
+            </p>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              <strong>Before:</strong> users struggled to understand coverage at a glance.<br>
+              <strong>After:</strong> the new layout focuses on recognition, coverage clarity, and a clear next step per device.
+            </p>
+            <div class="cs-two-col" style="margin-top:var(--sp-4);">
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/12d53a1c-11ca-4c32-ae66-4f73b07d33bf"
+                       alt="Devices screen before redesign"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">Before — technical details, hard to scan</div>
+              </div>
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/eca759ea-d180-4efe-bd07-55353f716ad5"
+                       alt="Devices screen after redesign — coverage clear, one action per device"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">After — coverage clear, one clear next action per device</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subscriptions -->
+          <div style="margin-bottom: var(--sp-8);" data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">Subscriptions</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              This screen is about reassurance, not exploration. Users want to understand their plan status quickly and confidently.
+            </p>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              <strong>Before:</strong> subscription details were presented in dense blocks of text. Plan status and actions were easy to miss.<br>
+              <strong>After:</strong> plans are clearly separated by state, with one primary action per plan.
+            </p>
+            <div class="cs-two-col" style="margin-top:var(--sp-4);">
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/c17a152f-5a91-40ae-a9e0-48070369b57e"
+                       alt="Subscriptions before redesign"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">Before — dense text, status easy to miss</div>
+              </div>
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/2231ac56-f2a8-4487-97c0-8d12c9d068a4"
+                       alt="Subscriptions after redesign — plan status clearly labeled, active and expired separated"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">After — plan status clearly labelled, active and expired plans separated</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- My Account -->
+          <div data-reveal="fade-up">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-2);">My Account</div>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              This screen contains sensitive information, so the focus was on reducing friction and making changes feel safe.
+            </p>
+            <p class="cs-body" style="margin-bottom:var(--sp-4);">
+              <strong>Before:</strong> account details were fragmented across sections. Users had to search to update basic information.<br>
+              <strong>After:</strong> information is grouped logically and editable fields are easy to find.
+            </p>
+            <div class="cs-two-col" style="margin-top:var(--sp-4);">
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/0656d1ff-8b7a-43a5-9b1c-f332a4620791"
+                       alt="My Account before redesign"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">Before — fragmented sections, hard to navigate</div>
+              </div>
+              <div class="cs-image-block" style="margin:0;">
+                <div class="cs-image-block__visual" style="padding:0;background:var(--surface-muted);aspect-ratio:4/3;">
+                  <img src="https://www.figma.com/api/mcp/asset/e8d197d3-7fc5-43d8-aaa4-af02531fa42e"
+                       alt="My Account after redesign — information grouped, editable fields clearly marked"
+                       style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />
+                </div>
+                <div class="cs-image-block__caption">After — information grouped by type, editable fields clearly marked</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- 6. Impact -->
+        <section class="cs-section" id="impact">
+          <div class="cs-section__header" data-reveal="fade-up">
+            <div class="cs-section__label">06 — Impact</div>
+            <h2 class="cs-section__title">A more confident, less demanding account</h2>
+          </div>
+
+          <div class="cs-two-col" data-reveal="fade-up" data-delay="1">
+            <div class="cs-insight" style="margin:0;">
+              <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-3);">User Impact</div>
+              <p class="cs-body" style="font-size:var(--text-sm);">
+                The biggest change was how confident the account feels. Users can immediately see their protection status, plan, and whether any action is needed — without searching or scanning. The account became easier to read, more predictable, and much less mentally demanding.
+              </p>
+            </div>
+            <div class="cs-insight" style="margin:0;">
+              <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-3);">Product Impact</div>
+              <p class="cs-body" style="font-size:var(--text-sm);">
+                Clearer structure reduced confusion around protection and plan status, made upgrade and renewal moments easier to understand, and created a more flexible account foundation for future features.
+              </p>
+            </div>
+          </div>
+
+          <div class="cs-insight" data-reveal="scale" data-delay="1" style="margin-top:var(--sp-5);">
+            <div style="font-size:var(--text-xs);font-weight:600;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--tertiary);margin-bottom:var(--sp-3);">What I Learned</div>
+            <div class="cs-insight__quote">In security products, my role as a designer is to remove decisions and interpretation — especially when safety is at stake. Users may say they want control, but when they open their account, they're really looking for reassurance. The account's job isn't to offer more control; it's to clearly show that everything is already handled.</div>
+          </div>
+
+          <p class="cs-body" data-reveal="fade-up" data-delay="2" style="margin-top: var(--sp-3); font-size: var(--text-sm); color: var(--tertiary);">
+            Note: I left the company before launch, so post-launch metrics were not available.
+          </p>
+        </section>
+
+      </article>
+    </div>
+
+  </main>
+
+
+  <!-- ========== NEXT PROJECT ========== -->
+  <section class="cs-next" aria-label="Next project">
+    <div class="container" style="text-align: center;">
+      <div class="cs-next__label" data-reveal="fade-up">Next Case Study</div>
+      <h2 class="cs-next__title" data-reveal="fade-up" data-delay="1">
+        PIA — Design System
+      </h2>
+      <a href="case-study-pulse.html" class="btn btn--outline-light btn--lg" data-reveal="fade-up" data-delay="2">
+        View Case Study
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="index.html" class="footer__brand">KB.</a>
+        <div class="footer__links">
+          <a href="mailto:kcbobrov@gmail.com" class="footer__link">kcbobrov@gmail.com</a>
+          <a href="https://linkedin.com/in/kseniabobrov" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <span class="footer__copy">&copy; 2025 Ksenia Bobrov</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
